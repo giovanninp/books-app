@@ -1,5 +1,24 @@
 # React + TypeScript + Vite
 
+## Running project
+
+### Install dependencies
+```
+$ yarn
+```
+
+### Running development
+
+```
+$ yarn dev
+```
+
+### Setup the .env
+```
+$ cp .env.example .env
+```
+And update with the related infos.
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:

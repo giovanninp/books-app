@@ -1,0 +1,2 @@
+export const LAYOUT_HEADER_HEIGHT_IN_PX = 80;
+export const LAYOUT_FOOTER_HEIGHT_IN_PX = 60;

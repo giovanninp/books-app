@@ -1,9 +1,7 @@
+import { SearchBooks } from "./books/screens/search-books";
+
 const App = () => {
-  return (
-    <div className="bg-background flex flex-1 flex-col items-center justify-center">
-      Hello World
-    </div>
-  );
+  return <SearchBooks />;
 };
 
 export default App;
